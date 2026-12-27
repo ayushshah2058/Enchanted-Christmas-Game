@@ -20,10 +20,10 @@ import { CreditsModal } from './components/CreditsModal.jsx';
 
 function GameShell() {
   const { screen, curtainVisible } = useGame();
-
+// App`
   return (
     <div id="app" className="app-root">
-      <GameCanvas />
+      <GameCanvas />``
 
       <div
         className={`transition-curtain${curtainVisible ? ' visible' : ''}`}
